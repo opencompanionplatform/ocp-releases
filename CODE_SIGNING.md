@@ -3,7 +3,7 @@
 This document explains how Windows artifacts published by [Open Companion Platform](https://github.com/opencompanionplatform/ocp-releases) are identified, verified, and—when available—signed.
 
 > [!IMPORTANT]
-> **There is currently no approved OCP Stable release.** Public preview and test artifacts may be **unsigned**. An artifact must not be described as Authenticode-signed, independently reproducible, or production-trusted unless its own published evidence supports that claim.
+> **OCP v0.1.0 is the first approved Stable release, published December 23, 2026.** This exact release has an Ed25519-signed update manifest and Authenticode-unsigned Windows installers, explicitly accepted by the project Owner. See its [release notes](https://github.com/opencompanionplatform/ocp-releases/releases/tag/v0.1.0) for exact asset hashes and documented acceptance scope. Public preview and test artifacts may also be **unsigned**. An artifact must not be described as Authenticode-signed, independently reproducible, or production-trusted unless its own published evidence supports that claim.
 
 ## Project and release channels
 
@@ -44,7 +44,7 @@ Before a production release is approved, maintainers should record and verify:
 7. Clean-install, cold-start, upgrade, rollback, and application behavior acceptance on the supported architectures.
 8. Manual release approval before creating or promoting an official Stable tag.
 
-A preview may be published with **documented exceptions**, provided its experimental nature and unsigned status are unmistakable. A skipped gate is not a passing gate.
+A preview may be published with **documented exceptions**, provided its experimental nature and unsigned status are unmistakable. A skipped gate is not a passing gate. The v0.1.0 Owner separately accepted the exact unsigned Authenticode distribution and the performance-soak disposition `NOT_RUN_OWNER_ACCEPTED`. Neither is a passing Authenticode or performance test, and neither grants an exception for a subsequent release.
 
 ## Signing scope and upstream software
 
@@ -75,7 +75,7 @@ Get-AuthenticodeSignature .\<downloaded-installer.exe> |
   Select-Object Status, SignerCertificate
 ```
 
-Avoid executing a build if its claimed signer or checksum does not match its release documentation. The absence of a signature on an explicitly unsigned Test/Preview build is expected but **not** evidence of authenticity.
+Avoid executing a build if its claimed signer or checksum does not match its release documentation. The absence of an Authenticode signature on an explicitly unsigned artifact (including the exact approved v0.1.0 distribution) is expected but **not** evidence of publisher identity.
 
 ## Security and privacy
 
@@ -87,4 +87,4 @@ See the [Privacy Policy](https://ocp-store-prd.pages.dev/privacy/) for optional 
 
 This policy replaces historical language that described SignPath Foundation participation as pending. Any future signing provider or release policy change should be documented and reviewed before the corresponding artifacts are promoted.
 
-Last reviewed: **10 October 2026**.
+Policy last reviewed: **10 October 2026**. Release-status documentation updated: **23 December 2026**.

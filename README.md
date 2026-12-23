@@ -1,122 +1,103 @@
-# Open Companion Platform — Downloads & Releases
+<p align="center">
+  <img src="images/ocp-logo.png" alt="Open Companion Platform logo" width="112">
+</p>
 
-**A character-driven desktop companion for Windows.**
-Bring animated companions to your desktop, customize their appearance and interactions, and discover additional characters, effects, and skills as the platform evolves.
+<h1 align="center">Open Companion Platform</h1>
+<p align="center"><strong>Bring a little personality to your Windows desktop.</strong></p>
+<p align="center">Animated companions · Character customization · OCP Store · Studio tools</p>
 
-[**Browse Windows downloads →**](https://github.com/opencompanionplatform/ocp-releases/releases) · [Desktop source code](https://github.com/opencompanionplatform/ocp-desktop) · [OCP Store](https://ocp-store-prd.pages.dev) · [Privacy policy](https://ocp-store-prd.pages.dev/privacy/)
+<p align="center">
+  <a href="https://github.com/opencompanionplatform/ocp-releases/releases/latest"><img alt="Latest stable release" src="https://img.shields.io/github/v/release/opencompanionplatform/ocp-releases?label=stable&color=2563eb"></a>
+  <img alt="Windows x64 and ARM64" src="https://img.shields.io/badge/Windows-x64%20%7C%20ARM64-1676d2">
+  <a href="https://github.com/opencompanionplatform/ocp-desktop/blob/main/LICENSE"><img alt="Apache 2.0 source license" src="https://img.shields.io/badge/source%20license-Apache--2.0-16a34a"></a>
+  <img alt="Languages English and Thai" src="https://img.shields.io/badge/languages-English%20%7C%20Thai-64748b">
+</p>
 
-![Platform](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20ARM64-2563eb)
-![Project license](https://img.shields.io/badge/license-Apache--2.0-16a34a)
-![Release maturity](https://img.shields.io/badge/release%20channel-Preview%20%2F%20Test-f59e0b)
+<p align="center">
+  <a href="#download-ocp">Download for Windows</a> ·
+  <a href="https://ocp-store-prd.pages.dev/">Explore the Store</a> ·
+  <a href="https://github.com/opencompanionplatform/ocp-desktop">View source</a>
+</p>
+
+> **v0.1.0 — First Official Stable Release.** Released December 23, 2026, for Windows x64 and ARM64. [Read the release notes](https://github.com/opencompanionplatform/ocp-releases/releases/tag/v0.1.0).
+
+## Download OCP
+
+| Architecture | Recommended installer | Portable ZIP |
+| :--- | :--- | :--- |
+| **Windows x64** (Intel / AMD) | [Download Setup](https://github.com/opencompanionplatform/ocp-releases/releases/download/v0.1.0/ocp-windows-x86_64-0.1.0-setup.exe) | [Download ZIP](https://github.com/opencompanionplatform/ocp-releases/releases/download/v0.1.0/ocp-windows-x86_64-0.1.0.zip) |
+| **Windows ARM64** (Windows on Arm) | [Download Setup](https://github.com/opencompanionplatform/ocp-releases/releases/download/v0.1.0/ocp-windows-arm64-0.1.0-setup.exe) | [Download ZIP](https://github.com/opencompanionplatform/ocp-releases/releases/download/v0.1.0/ocp-windows-arm64-0.1.0.zip) |
+
+Windows 11, matching CPU architecture. Installers are per-user; use the ZIP if you prefer to extract and run the bundled launcher. Future releases are listed on the [official Releases page](https://github.com/opencompanionplatform/ocp-releases/releases/latest).
 
 > [!IMPORTANT]
-> **OCP is in the preview/testing stage. There is no approved Stable release at this time.** Downloads marked **TEST**, **PREVIEW**, **POC**, **LOCAL**, or **UNSIGNED** are for evaluation, not production deployment. Some older proof-of-concept tags have legacy GitHub release classifications; **a non-prerelease label by itself does not mean Stable**. Always read the individual release notes.
+> **Windows Authenticode: unsigned for v0.1.0.** The Stable update manifest is Ed25519-signed; that does not make the installer Authenticode-signed. Windows may show a SmartScreen warning or block execution under a managed policy. Verify the published SHA-256 digest before running a download, and never disable endpoint protection. [Release integrity policy](CODE_SIGNING.md).
 
-## What is OCP?
+## A companion that feels part of your desktop
 
-Open Companion Platform (OCP) is an open-source Windows desktop companion project. The Desktop application combines an animated character runtime with native window interaction, a desktop control center, and an extensible package ecosystem.
+| Experience | Explore |
+| :--- | :--- |
+| **Desktop Companion** | Animated characters, desktop movement and direct drag interactions. |
+| **Control Center** | Home and Settings for appearance, behavior, character selection and startup preferences. |
+| **OCP Store** | Discover compatible characters, effects and skills, review capabilities and preview published animations before adding content. |
+| **Studio & content tools** | Work with companion content and animation assets. Creator workflows and experimental features continue to evolve in the [Desktop project](https://github.com/opencompanionplatform/ocp-desktop). |
 
-Depending on the build and enabled features, you can explore:
+## See OCP in action
 
-| Experience | What it provides |
-| --- | --- |
-| **Desktop companions** | Animated characters that appear and move on the Windows desktop |
-| **Native interaction** | Hover controls, drag interactions, character placement and desktop movement |
-| **Personalization** | Character packages, visual effects, display options, and Thai/English UI |
-| **Desktop Shell & Studio** | A control center and integrated tools for working with companion content |
-| **Store & packages** | Optional discovery, installation, and management of compatible content |
-| **AI & voice experiments** | Optional capabilities under active development; availability varies by release |
+### Discover companions
 
-Not every feature is available or fully validated in every preview. The release notes are the source of truth for a specific build.
+<a href="https://ocp-store-prd.pages.dev/"><img src="images/ocp-store-home.jpg" alt="Actual OCP Store home page featuring Sabai Sompoo, category tabs for Characters, Skills and Effect Packs." width="100%"></a>
 
-## Download for Windows
+*The public Store — discover a companion before bringing it to your desktop.*
 
-**Official distribution:** [github.com/opencompanionplatform/ocp-releases/releases](https://github.com/opencompanionplatform/ocp-releases/releases)
+### Preview animations before installing
 
-| Your Windows device | Installer (when published) | Portable archive (when published) |
-| --- | --- | --- |
-| **x64 (Intel / AMD)** | `ocp-windows-x86_64-<version>-setup.exe` | `ocp-windows-x86_64-<version>.zip` |
-| **ARM64 (Windows on Arm)** | `ocp-windows-arm64-<version>-setup.exe` | `ocp-windows-arm64-<version>.zip` |
+<a href="https://ocp-store-prd.pages.dev/c/sabai-sompoo"><img src="images/ocp-store-preview.jpg" alt="Actual Sabai Sompoo Store detail view showing an Idle frame, animation selector and published capabilities." width="100%"></a>
 
-The two architectures are **not interchangeable**. A release may publish only one architecture; do not substitute an older build without checking its release notes. For testing, use Windows 11 with a supported architecture unless the specific release explicitly documents other support.
+*The public character detail page displays animation previews and published capabilities. Screenshots captured from the live public Store on December 23, 2026; the web catalog may change independently of Desktop releases.*
 
-### Install with the setup program
+AI chat and voice may require additional provider setup and are not enabled by every character or build. The screenshots show the actual web Store; they are not simulated Windows desktop or Studio screenshots.
 
-1. Open the [Releases page](https://github.com/opencompanionplatform/ocp-releases/releases) and select the exact version you intend to test.
-2. Read its release notes, known issues, signing status, and test scope.
-3. Download the correct Windows `-setup.exe` and the accompanying `SHA256SUMS.txt`, if provided.
-4. Verify the checksum and publisher/signature information **before** running the installer.
-5. Run the setup program and follow its prompts. If applicable, finish the First Run experience and review the application's startup and privacy settings.
+## Get started
 
-### Run the portable build
+1. **Download** the correct installer or portable ZIP above and verify the SHA-256 digest against the [release assets](https://github.com/opencompanionplatform/ocp-releases/releases/tag/v0.1.0).
+2. **Install or extract.** Run Setup for your user account, or extract the ZIP into a dedicated writable folder and start `ocp-launcher.exe`.
+3. **Make it yours.** Open Home / Settings and explore the [OCP Store](https://ocp-store-prd.pages.dev/) for compatible content. Sign in for optional Cloud Library features where applicable.
 
-1. Download the matching `.zip` archive.
-2. Verify its SHA-256 checksum, then extract **all** files into a dedicated folder.
-3. Start `ocp-launcher.exe` from the extracted folder.
-4. Exit OCP before replacing or removing the extracted files.
+Exit OCP before replacing or removing portable files. Installed and portable builds can share per-user data; preserve your settings and review startup preferences.
 
-Portable installations and installed versions can share per-user settings. Testing a clean First Run requires a **fresh Windows user profile or isolated VM**, not simply extracting a new archive over an existing profile.
+## Releases, updates and trust
 
-## Verify your download
+| Channel | Purpose |
+| :--- | :--- |
+| **Stable** | Official approved releases for general use, starting with **v0.1.0**. |
+| **Preview** | Separate early-access update channel with its own manifest and known limitations. |
+| **Historical Test / POC** | Earlier engineering and compatibility builds; not recommended for general installation. |
 
-The SHA-256 checksum verifies file integrity, **not who published the file**. When the release provides `SHA256SUMS.txt`, compare its entry against the local result:
+- [Latest Stable release](https://github.com/opencompanionplatform/ocp-releases/releases/latest)
+- [Stable update manifest](https://github.com/opencompanionplatform/ocp-releases/releases/latest/download/update-manifest.json)
+- [Public source for v0.1.0](https://github.com/opencompanionplatform/ocp-desktop/tree/a806cccf4632c2ce902b2ba7860e218139a9d2f8)
+- [Code Signing & Release Integrity policy](CODE_SIGNING.md)
 
-```powershell
-Get-FileHash .\ocp-windows-arm64-<version>-setup.exe -Algorithm SHA256
-```
-
-To inspect a Windows executable's Authenticode status:
+For v0.1.0, Windows x64 and ARM64 release artifacts have published SHA-256 digests and the Stable update manifest uses the established Ed25519 trust key. The installer executables themselves are **not Authenticode-signed**. Performance soak was not run for this exact release (owner-accepted); see the release notes for scope and limitations.
 
 ```powershell
-Get-AuthenticodeSignature .\ocp-windows-arm64-<version>-setup.exe |
+Get-FileHash .\ocp-windows-x86_64-0.1.0-setup.exe -Algorithm SHA256
+Get-AuthenticodeSignature .\ocp-windows-x86_64-0.1.0-setup.exe |
   Select-Object Status, SignerCertificate
 ```
 
-Replace the example filename with the exact artifact you downloaded. **`NotSigned` means the executable is not Authenticode-signed.** Windows may display a SmartScreen warning for unsigned previews. Do not disable security protection or treat a checksum as a substitute for publisher verification. Use test builds only if you understand and accept that risk.
+Compare the exact filename and digest with the release asset metadata. A checksum verifies file integrity, not publisher identity. Do not treat an unsigned manifest or installer as signed.
 
-An update-manifest signature, when present and verified, is **not the same thing** as an Authenticode signature on the installer. An `unsigned` manifest is not an authenticated production update.
+## About this project
 
-Read the full [Code Signing & Release Integrity Policy](CODE_SIGNING.md).
+This is the official **release distribution repository**, not the application source repository.
 
-## Release channels
+- [Desktop source (Apache-2.0)](https://github.com/opencompanionplatform/ocp-desktop) — application and runtime source, build scripts and public release contracts.
+- [OCP Store](https://ocp-store-prd.pages.dev/) — separately hosted companion catalog.
+- [Report an issue](https://github.com/opencompanionplatform/ocp-desktop/issues) — include your exact release, architecture, Windows version and reproducible steps. Remove private data from shared logs.
+- [Security policy](https://github.com/opencompanionplatform/ocp-desktop/blob/main/SECURITY.md) · [Privacy policy](https://ocp-store-prd.pages.dev/privacy/) · [Source license](https://github.com/opencompanionplatform/ocp-desktop/blob/main/LICENSE)
 
-| Channel | Purpose | Intended audience |
-| --- | --- | --- |
-| **Test / Local / POC** | Debugging, physical acceptance and compatibility checks | Developers and designated testers |
-| **Public Preview / Beta** | Early access with documented known issues and verified downloads | Informed early adopters |
-| **Stable** | Approved release after the project's acceptance, provenance, and security gates pass | General use |
-
-**Stable has not been declared.** A version number, a generated artifact, or a green build alone does not confer Stable status.
-
-Each public release should clearly identify its channel, architecture, source revision, changes, known limitations, signing status, and verification material. Availability of those items can differ for historical test releases.
-
-## Open source, provenance & trust
-
-This repository distributes release files. It is **not** the application source repository.
-
-- [**Desktop source — `ocp-desktop`**](https://github.com/opencompanionplatform/ocp-desktop): public desktop/runtime source, build scripts, and release-related contracts.
-- [**Official release files — `ocp-releases`**](https://github.com/opencompanionplatform/ocp-releases): installers, portable archives, release notes, and associated evidence.
-- [**OCP Store**](https://ocp-store-prd.pages.dev): separately operated hosted services and downloadable content.
-
-The public source is synchronized from an integration repository using an allowlisted export process. Approved releases must identify the corresponding **public source commit**, not merely an uncommitted local build. Where published, look for build provenance, checksums, and other release evidence attached to the specific release.
-
-Official update trust, marketplace trust, code signing, and GitHub release access are separate controls; none should be inferred from the presence of a download link alone.
-
-## Help, feedback & security
-
-For reproducible application issues, use the [Desktop issue tracker](https://github.com/opencompanionplatform/ocp-desktop/issues). Include the release tag, architecture, Windows version, reproduction steps, and relevant logs where safe. Remove tokens, account details, and other private data before sharing logs.
-
-**Security vulnerabilities:** do **not** disclose sensitive details in a public issue. Follow the [Security Policy](https://github.com/opencompanionplatform/ocp-desktop/blob/main/SECURITY.md) or email **opencompanionplatform@gmail.com**.
-
-- [Privacy policy](https://ocp-store-prd.pages.dev/privacy/)
-- [Source privacy document](https://github.com/opencompanionplatform/ocp-desktop/blob/main/PRIVACY.md)
-- [Source repository README](https://github.com/opencompanionplatform/ocp-desktop)
-- [Release integrity and signing policy](CODE_SIGNING.md)
-
-## License & acknowledgements
-
-The OCP Desktop source is licensed under the [Apache License, Version 2.0](https://github.com/opencompanionplatform/ocp-desktop/blob/main/LICENSE). Bundled third-party components and content may have additional licenses and attribution requirements; consult each distribution's notices.
-
----
+Bundled third-party software and character content may have separate license and attribution requirements; consult the included notices. Report security vulnerabilities privately via the security policy or `opencompanionplatform@gmail.com`.
 
 <p align="center"><strong>Open Companion Platform</strong> · Open source desktop companions, built for an extensible future.</p>
